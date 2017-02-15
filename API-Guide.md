@@ -2,7 +2,7 @@ This Guide assumes you have a preferred Blockstack Node-Red Server up and runnin
 
 ***
 
-The server path and port and secret are specify in the app  you want to communicate with to interface with the blockchain.
+The host/ip, the port and a secret are specified in the Account Settings in order to facilitate your api interface with the blockchain.
 
 ### JWT 
 API calls currently are using JWT HS256 for encoding/decoding
