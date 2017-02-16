@@ -7,6 +7,6 @@ After you have your [Server Prequisites](https://github.com/cryptocracy/flows/wi
 * Goto Settings (top right)
 * Set the Host/IP, Port, & Secret.
 
-Upon save you should see the Bitcoin Balance and Address (including a QR of Address)
+Upon save you should see your Bitcoin Balance and Address (including a QR of Address)
 
 [Video of Setup](https://www.youtube.com/watch?v=MJvzBzuyNRM)
