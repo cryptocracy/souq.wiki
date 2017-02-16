@@ -1,4 +1,4 @@
-Welcome to the Souq Setup Guide wiki!
+Welcome to the Souq Setup Guide.
 
 After you have your [Server Prequisites](https://github.com/cryptocracy/flows/wiki/Setup-Guide) in place you are ready to finish the setup:
 
